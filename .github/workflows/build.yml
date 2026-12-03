@@ -13,5 +13,4 @@ jobs:
     - name: Upload APK
       uses: actions/upload-artifact@v3
       with:
-        name: Godzilla-APK
-        path: bin/*.apk
+        name: Godzilla-API
